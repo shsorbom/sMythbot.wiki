@@ -9,7 +9,7 @@
 - [ ] Matrix  
 
 ## Security
-None yet 😬  
+- [ ] Disallow loopback address setup  
 
 # Version 1.0
 
@@ -26,10 +26,13 @@ None yet 😬
 
 # Version 2.0
 ## Mythbot Supported commands  
-- [ ] Upload episodes to the cloud 
+- [ ] Upload episodes to the cloud
+- [ ] Reboot command (Implement security steps first!)
+- [ ] Delete Shows 
 
 ## Protocol support
 - [ ] POP3
 
 ## Security  
 - [ ] Support Matrix E2E Rooms
+- [ ] Implement power level based command whitelists
