@@ -1,12 +1,12 @@
 # Version 0.5
 
 ## Mythbot Supported commands
-- [ ] Basic bot setup  
+- [x] Basic bot setup  
 - [ ] Query System time, hostname, and mythtv version information  
-- [ ] Get a table formatted list of upcoming shows  
+- [x] Get a table formatted list of upcoming shows  
 
 ## Protocol support  
-- [ ] Matrix  
+- [x] Matrix  
 
 ## Security
 - [ ] Disallow loopback address setup  
