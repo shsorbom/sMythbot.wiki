@@ -6,7 +6,7 @@ sMythbot should operate on a separate matrix account from your main one. Before 
 
 # Step 2: Invite your main account into a room with sMythbot
 Log into the smythbot account you created and send an invitation to your main account. Apply this step for all user accounts you wish to allow to control sMythbot.  
-**Warning:** As mentioned it the readme, sMythbot does not currently implement any permission security at all. Be aware of this when inviting friends or family. Save your account information somewhere and logout
+**Warning:** As mentioned in the readme, sMythbot does not currently implement any permission security at all. Be aware of this when inviting friends or family. Save your account information somewhere and logout
 
 # Step 3 The First Run
 Navigate to where you downloaded the sMythbot source code and run ithe file `smythbot-main.py` in Python 3. The program will display a message informing you that a template configuration has been written to `~/.smythbot/config.ini`. Open the config file in a text editor. Under `[Matrix Settings]`, set the username, password, and homeserver information to match the account information you created in step 1. Close the config file.  
