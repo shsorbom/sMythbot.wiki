@@ -18,7 +18,7 @@ When you are ready, execute the `smythbot-main.py` file again.
 Log into your main matrix account from the client of your choice, navigate to the room sMythbot invited you to, and type the following into your chat client:  
 `!smythbot set mythbackend address "your-mythtv-backend-address"`.  
 **Note:** Do not include `http://` or `https://` in your backend URL. If you do, you will get a message saying: `Malformed Command`.  
-If you are running your Myth Tv back end on a non-standard port (anything other than 6544) you will also need to set port using the `!smythbot set mythbackend port` command.
+If you are running your Myth Tv back end on a non-standard port (anything other than 6544) you will also need to set the custom port using the `!smythbot set mythbackend port` command.
 
 # Step 5: Getting Help
 In order to see a current list of supported commands, navigate to the smythbot room and type `!smythbot help` into your chat client. You should be ready yo go!
