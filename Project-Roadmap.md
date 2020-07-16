@@ -1,24 +1,33 @@
-# Version 0.5
+# Version 0.0.1
+## Mythbot Supported commands
+- [x] Basic bot setup.  
+- [x] Get a formatted list of recorded programs.  
+- [x] Get a table formatted list of upcoming shows.
+
+# Version 0.0.2
+ ## Mythbot Supported commands
+- [ ] Implement Tv guide search by title
+- [ ] Implement basic display filtering
+- [ ] Implement basic power level based command whitelists
+
+## Project Maintenance  
+- [ ] Make sMythbot easier to install.
+- [ ] Add command line options
+
+# Version 0.5.0
 
 ## Mythbot Supported commands
-- [x] Basic bot setup  
-- [ ] Query System time, hostname, and mythtv version information  
-- [x] Get a table formatted list of upcoming shows  
+- [ ] Query System time, hostname, and mythtv version information.
+- [ ] Implement advanced display filtering syntax for commands
 
-## Protocol support  
-- [x] Matrix  
-
-## Security
-- [ ] Disallow loopback address setup  
 
 # Version 1.0
 
 ## Mythbot Supported commands
-- [ ] Seearch and Schedule Shows  
+- [ ] Schedule Shows  
 - [ ] Run guide cleanup  
 - [ ] Support Mythtv OSD Messaging protocol  
-## Protocol support  
-- [ ] Imap  
+  
 
 ## Security  
 - [ ] Implement MXID whitelists for join requests  
@@ -30,9 +39,7 @@
 - [ ] Reboot command (Implement security steps first!)
 - [ ] Delete Shows 
 
-## Protocol support
-- [ ] POP3
 
 ## Security  
 - [ ] Support Matrix E2E Rooms
-- [ ] Implement power level based command whitelists
+
