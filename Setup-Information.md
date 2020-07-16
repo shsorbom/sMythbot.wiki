@@ -5,7 +5,7 @@ This guide assumes you have followed the installation instructions first.
 sMythbot should operate on a separate matrix account from your main one. Before doing anything else, you should have an account ready specifically for sMythbot's use.
 
 # Step 2: Invite your main account into a room with sMythbot
-Log into the smythbot account you created and send an invitation to your main account Apply this step for all user accounts you wish to allow to control sMythbot.  
+Log into the smythbot account you created and send an invitation to your main account. Apply this step for all user accounts you wish to allow to control sMythbot.  
 **Warning:** As mentioned it the readme, sMythbot does not currently implement any permission security at all. Be aware of this when inviting friends or family. Save your account information somewhere and logout
 
 # Step 3 The First Run
