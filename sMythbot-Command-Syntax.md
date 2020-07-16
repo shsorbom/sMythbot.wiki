@@ -6,10 +6,6 @@ The `[command]` section can be any command sMythbot can interpret. For example, 
 `!smythbot help`  
 will cause sMythbot to output a friendly help message to the screen.
 
-# Dealing with a batch of Recordings
-Some Smythbot commands require you to enter a recording, or season title. It is possible to process a batch of shows/seasons like this:
-`!smythbot record series The Blacklist | Zoey's Extraordinary Playlist | Speed Racer` 
-
 # Advanced Syntax
 ## Chaining Commands Together
 It is possible to have more than one command in a single message by using the following syntax:  
