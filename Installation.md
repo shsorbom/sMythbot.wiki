@@ -16,6 +16,6 @@ Now we need to get the Mythtv source code:
 `python3 setup.py install`
 
 # sMythbot Manual install
-Clone (or download) the sMythbot repo. Make sure the prerequisites are installed. Execute `smythbot-main.py`) on the same subnet as your Myth Tv.
+Clone (or download) the sMythbot repo. Make sure the prerequisites are installed. Execute `smythbot-main.py` on the same subnet as your Myth Tv.
 See the setup page for more information.
 # sMythbot Snap package install   
